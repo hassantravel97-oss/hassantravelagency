@@ -1,0 +1,8 @@
+{
+  "name": "Hassan Travel Agency - International Visas & Overseas Jobs",
+  "description": "Hassan Travel Agency is a premium luxury travel agency and immigration consultancy providing Europe work permits, tourist visas, and professional recruitment services.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
